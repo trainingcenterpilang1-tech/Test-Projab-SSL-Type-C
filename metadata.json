@@ -1,0 +1,8 @@
+{
+  "name": "Test Projap SSL Type C",
+  "description": "Aplikasi ujian Kenaikan Jabatan",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
